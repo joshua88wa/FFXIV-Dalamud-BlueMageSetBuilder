@@ -1,3 +1,5 @@
+[![AI-DECLARATION: copilot](https://img.shields.io/badge/%E4%B7%BC%20AI--DECLARATION-copilot-fee2e2?labelColor=fee2e2)](https://ai-declaration.md)
+
 <img src="images/icon.png" alt="" width="96" align="right">
 
 # Blue Mage Set Builder
@@ -284,7 +286,7 @@ Which spells each Masked Carnivale stage needs comes from
 ([source](https://github.com/RoarkGit/Blue-Academy)). Their stage guides are the place
 to go for how to actually clear each stage.
 
-Written with the help of an LLM, in case that matters to you.
+How AI was used in this project is described in [AI-DECLARATION.md](AI-DECLARATION.md).
 
 ## Building
 
