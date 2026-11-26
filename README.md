@@ -1,5 +1,4 @@
 [![AI-DECLARATION: copilot](https://img.shields.io/badge/%E4%B7%BC%20AI--DECLARATION-copilot-fee2e2?labelColor=fee2e2)](https://ai-declaration.md)
-
 <img src="images/icon.png" alt="" width="96" align="right">
 
 # Blue Mage Set Builder
